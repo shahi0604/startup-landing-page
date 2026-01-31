@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: #f9b800;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-weight: 700;
+    color: #000;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+}
+
+/* Intro */
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+}
+
+.intro-text {
+    max-width: 50%;
+}
+
+.intro-text h1 {
+    margin-bottom: 20px;
+}
+
+.intro-text p {
+    margin-bottom: 20px;
+}
+
+.intro-img img {
+    width: 250px;
+}
+
+/* Button */
+.btn {
+    background-color: #f9b800;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Contact */
+.contact {
+    padding: 40px;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+}
+
+.contact input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: transparent;
+    border: 1px solid #f9b800;
+    border-radius: 20px;
+    color: #fff;
+}
+
+.contact input:focus {
+    outline: none;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+/* Table */
+.table-section {
+    padding: 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #f9b800;
+    padding: 12px;
+    text-align: left;
+}
+
+tfoot td {
+    background-color: #f9b800;
+    color: #000;
+    font-weight: 600;
+}
